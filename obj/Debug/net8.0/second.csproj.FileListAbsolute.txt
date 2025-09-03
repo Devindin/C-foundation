@@ -1,0 +1,14 @@
+E:\C#\second\second\bin\Debug\net8.0\second.exe
+E:\C#\second\second\bin\Debug\net8.0\second.deps.json
+E:\C#\second\second\bin\Debug\net8.0\second.runtimeconfig.json
+E:\C#\second\second\bin\Debug\net8.0\second.dll
+E:\C#\second\second\bin\Debug\net8.0\second.pdb
+E:\C#\second\second\obj\Debug\net8.0\second.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#\second\second\obj\Debug\net8.0\second.AssemblyInfoInputs.cache
+E:\C#\second\second\obj\Debug\net8.0\second.AssemblyInfo.cs
+E:\C#\second\second\obj\Debug\net8.0\second.csproj.CoreCompileInputs.cache
+E:\C#\second\second\obj\Debug\net8.0\second.dll
+E:\C#\second\second\obj\Debug\net8.0\refint\second.dll
+E:\C#\second\second\obj\Debug\net8.0\second.pdb
+E:\C#\second\second\obj\Debug\net8.0\second.genruntimeconfig.cache
+E:\C#\second\second\obj\Debug\net8.0\ref\second.dll
